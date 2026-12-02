@@ -218,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0202-happy-number) |
+| [0223-rectangle-area](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0223-rectangle-area) |
 | [0231-power-of-two](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0268-missing-number) |
@@ -541,4 +542,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0274-h-index](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0274-h-index) |
+## Geometry
+|  |
+| ------- |
+| [0223-rectangle-area](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0223-rectangle-area) |
 <!---LeetCode Topics End-->
