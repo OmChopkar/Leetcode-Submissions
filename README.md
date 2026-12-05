@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3340-check-balanced-string](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/3340-check-balanced-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/3498-reverse-degree-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3692-majority-frequency-characters](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/3692-majority-frequency-characters) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/3775-reverse-words-with-same-vowel-count) |
 | [3813-vowel-consonant-score](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/3813-vowel-consonant-score) |
@@ -354,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/2390-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
@@ -364,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/3775-reverse-words-with-same-vowel-count) |
 | [3813-vowel-consonant-score](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/3813-vowel-consonant-score) |
 ## Divide and Conquer
