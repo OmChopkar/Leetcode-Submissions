@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0500-keyboard-row) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0540-single-element-in-a-sorted-array](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0540-single-element-in-a-sorted-array) |
+| [0561-array-partition](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0645-set-mismatch) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0451-sort-characters-by-frequency) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0524-longest-word-in-dictionary-through-deleting) |
+| [0561-array-partition](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0645-set-mismatch) |
 | [0692-top-k-frequent-words](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0692-top-k-frequent-words) |
@@ -518,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0409-longest-palindrome) |
+| [0561-array-partition](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0561-array-partition) |
 | [0670-maximum-swap](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0670-maximum-swap) |
 | [0678-valid-parenthesis-string](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0680-valid-palindrome-ii) |
@@ -621,6 +624,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0274-h-index](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0274-h-index) |
+| [0561-array-partition](https://github.com/OmChopkar/Leetcode-GFG-Submissions/tree/master/0561-array-partition) |
 ## Geometry
 |  |
 | ------- |
